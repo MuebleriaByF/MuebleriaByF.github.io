@@ -1,0 +1,1504 @@
+/* ================= RESET ================= */
+
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:Arial,sans-serif;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:#0d0d0d;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* ================= FONDO ================= */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#7a5230,transparent 25%),
+    radial-gradient(circle at bottom right,#d9a441,transparent 25%),
+    #050505;
+
+    z-index:-1;
+
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:22px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+    align-items:center;
+
+    background:
+    rgba(0,0,0,0.35);
+
+    backdrop-filter:blur(14px);
+
+    z-index:5000;
+
+    border-bottom:
+    1px solid rgba(255,255,255,0.06);
+
+}
+
+/* ================= LOGO REMASTERIZADO ================= */
+
+.logo{
+
+    font-family:'Cinzel', serif;
+
+    font-size:34px;
+
+    font-weight:900;
+
+    letter-spacing:4px;
+
+    cursor:pointer;
+
+    position:relative;
+
+    background:
+    linear-gradient(
+        90deg,
+        #d9a441,
+        #fff4c7,
+        #d9a441
+    );
+
+    background-size:300%;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:
+    shine 5s linear infinite,
+    logoFloat 3s ease-in-out infinite;
+
+    transition:0.45s;
+
+}
+
+/* EFECTO HOVER */
+
+.logo:hover{
+
+    transform:
+    scale(1.05);
+
+    filter:
+    drop-shadow(0 0 18px rgba(217,164,65,0.7));
+
+}
+
+/* EFECTO CLICK */
+
+.logo-click{
+
+    animation:
+    pulseLogo 0.8s ease;
+
+}
+
+/* ANIMACION */
+
+@keyframes pulseLogo{
+
+    0%{
+
+        transform:
+        scale(1);
+
+        filter:
+        drop-shadow(0 0 0px gold);
+
+    }
+
+    50%{
+
+        transform:
+        scale(1.08);
+
+        filter:
+        drop-shadow(0 0 25px gold);
+
+    }
+
+    100%{
+
+        transform:
+        scale(1);
+
+        filter:
+        drop-shadow(0 0 0px gold);
+
+    }
+
+}
+
+.logo:hover{
+
+    letter-spacing:7px;
+
+    filter:
+    drop-shadow(0 0 18px rgba(217,164,65,0.6));
+
+}
+
+/* ================= MENU ================= */
+
+nav ul{
+
+    display:flex;
+
+    gap:24px;
+
+    list-style:none;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    padding:
+    13px 25px;
+
+    border-radius:15px;
+
+    transition:0.35s ease;
+
+    background:
+    rgba(255,255,255,0.04);
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+}
+
+nav a:hover{
+
+    color:#d9a441;
+
+    transform:
+    translateY(-4px);
+
+    background:
+    rgba(217,164,65,0.12);
+
+    border:
+    1px solid rgba(217,164,65,0.35);
+
+    box-shadow:
+    0 0 25px rgba(217,164,65,0.18);
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:120px 20px;
+
+}
+
+.hero-content{
+
+    max-width:900px;
+
+}
+
+.hero h1{
+
+    font-size:85px;
+
+    line-height:1.1;
+
+    margin-bottom:28px;
+
+    font-weight:900;
+
+}
+
+.hero p{
+
+    font-size:24px;
+
+    color:#d0d0d0;
+
+    line-height:1.6;
+
+    margin-bottom:40px;
+
+}
+
+/* ================= BOTONES ================= */
+
+.hero button,
+.contact button,
+.projects-btn{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #d9a441,
+        #f0cb69
+    );
+
+    color:black;
+
+    font-size:20px;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+}
+
+.hero button:hover,
+.contact button:hover,
+.projects-btn:hover{
+
+    transform:
+    scale(1.05);
+
+    box-shadow:
+    0 0 35px rgba(217,164,65,0.45);
+
+}
+
+/* ================= SECCIONES ================= */
+
+.services,
+.projects,
+.contact{
+
+    padding:120px 8%;
+
+    text-align:center;
+
+}
+
+.services h2,
+.projects h2,
+.contact h2{
+
+    font-size:60px;
+
+    margin-bottom:25px;
+
+}
+
+.projects-text,
+.contact p{
+
+    font-size:22px;
+
+    color:#cfcfcf;
+
+    margin-bottom:40px;
+
+}
+
+/* ================= CARDS ================= */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    transition:0.45s;
+
+    backdrop-filter:blur(12px);
+
+}
+
+.card:hover{
+
+    transform:
+    translateY(-10px);
+
+    box-shadow:
+    0 0 35px rgba(217,164,65,0.2);
+
+}
+
+.card i{
+
+    font-size:58px;
+
+    color:#d9a441;
+
+    margin-bottom:24px;
+
+}
+
+.card h3{
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+}
+
+.card p{
+
+    color:#d2d2d2;
+
+    line-height:1.7;
+
+    font-size:18px;
+
+}
+
+/* ================= BOTONES FLOTANTES ================= */
+
+.floating-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    width:68px;
+    height:68px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:30px;
+
+    z-index:6000;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 0 25px rgba(0,0,0,0.25);
+
+}
+
+.floating-btn:hover{
+
+    transform:
+    scale(1.1);
+
+}
+
+.whatsapp{
+
+    bottom:25px;
+
+    background:#25D366;
+
+}
+
+.phone{
+
+
+
+    bottom:105px;
+
+    background:#d9a441;
+
+}
+
+    .maps{
+
+    bottom:185px;
+
+    background:#ffffff;
+
+    color:black;
+
+}
+
+.facebook{
+
+    bottom:185px;
+
+    background:#1877F2;
+
+}
+
+/* ================= PANELES ================= */
+
+.panel,
+.works-panel,
+.contact-panel{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(0,0,0,0.82);
+
+    backdrop-filter:blur(14px);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    z-index:7000;
+
+}
+
+/* CONTENIDO */
+
+.panel-content,
+.works-content,
+.contact-panel-content{
+
+    width:95%;
+
+    max-width:1200px;
+
+    max-height:90vh;
+
+    overflow-y:auto;
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(25,25,25,0.97),
+        rgba(10,10,10,0.97)
+    );
+
+    border-radius:35px;
+
+    padding:55px;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 60px rgba(217,164,65,0.18);
+
+    position:relative;
+
+}
+
+/* X */
+
+.close-btn{
+
+    position:absolute;
+
+    top:18px;
+    right:28px;
+
+    font-size:48px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+}
+
+.close-btn:hover{
+
+    transform:
+    rotate(180deg)
+    scale(1.2);
+
+    color:#d9a441;
+
+}
+
+/* ================= TITULOS ================= */
+
+.panel-content h2,
+.works-content h2,
+.contact-panel-content h2{
+
+    text-align:center;
+
+    font-size:60px;
+
+    margin-bottom:18px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #d9a441,
+        #fff0b3,
+        #d9a441
+    );
+
+    background-size:200%;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:
+    shine 5s linear infinite;
+
+}
+
+.panel-subtitle,
+.contact-subtitle{
+
+    font-size:24px;
+
+    color:#d0d0d0;
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+/* ================= SERVICIOS PANEL ================= */
+
+.panel-services{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.service-box{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:0.45s;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+}
+
+.service-box:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    box-shadow:
+    0 0 40px rgba(217,164,65,0.25);
+
+}
+
+/* ICONOS */
+
+.icon-circle,
+.category-icon{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #d9a441,
+        #f4d47f
+    );
+
+    animation:
+    floatIcon 3s ease-in-out infinite;
+
+}
+
+/* TEXTO */
+
+.service-box h3{
+
+    font-size:32px;
+
+    margin-bottom:18px;
+
+}
+
+.service-box p{
+
+    color:#d0d0d0;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* ================= PANEL TRABAJOS ================= */
+
+.works-categories{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:40px;
+
+}
+
+.work-category{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:35px;
+
+    padding:35px;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+}
+
+.work-category h3{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:30px;
+
+}
+
+/* ================= SLIDER ================= */
+
+.slider{
+
+    position:relative;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* IMAGEN */
+
+.slider img{
+
+    width:100%;
+
+    max-width:850px;
+
+    height:500px;
+
+    object-fit:contain;
+
+    border-radius:28px;
+
+    transition:0.45s;
+
+    background:#111;
+
+}
+
+/* BOTONES */
+
+.slide-btn{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:65px;
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:
+    rgba(0,0,0,0.45);
+
+    color:white;
+
+    font-size:35px;
+
+    cursor:pointer;
+
+    transition:0.35s;
+
+    z-index:50;
+
+    backdrop-filter:blur(10px);
+
+}
+
+.left{
+
+    left:20px;
+
+}
+
+.right{
+
+    right:20px;
+
+}
+
+.slide-btn:hover{
+
+    background:#d9a441;
+
+    transform:
+    translateY(-50%)
+    scale(1.1);
+
+}
+
+/* ================= CONTACTO PANEL ================= */
+
+.contact-cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:28px;
+
+}
+
+.contact-card{
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    text-decoration:none;
+
+    color:white;
+
+    text-align:center;
+
+    transition:0.45s;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+}
+
+.contact-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    box-shadow:
+    0 0 35px rgba(217,164,65,0.25);
+
+}
+
+.contact-icon{
+
+    width:90px;
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+.whatsapp-icon{
+
+    background:#25D366;
+
+}
+
+.phone-icon{
+
+    background:#d9a441;
+
+}
+
+.facebook-icon{
+
+    background:#1877F2;
+
+}
+
+.contact-card h3{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+.contact-card p{
+
+    color:#d0d0d0;
+
+    font-size:18px;
+
+}
+
+/* ================= ANIMACIONES ================= */
+
+.logo-click{
+
+    animation:
+    logoWave 0.7s ease;
+
+}
+
+@keyframes logoWave{
+
+    0%{
+        letter-spacing:6px;
+    }
+
+    50%{
+        letter-spacing:12px;
+    }
+
+    100%{
+        letter-spacing:6px;
+    }
+
+}
+
+@keyframes shine{
+
+    0%{
+        background-position:0%;
+    }
+
+    100%{
+        background-position:200%;
+    }
+
+}
+
+@keyframes floatIcon{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+@keyframes logoFloat{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-4px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .hero h1{
+
+        font-size:58px;
+
+    }
+
+    nav{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .slider img{
+
+        height:320px;
+
+    }
+
+}
+
+/* ================= MOVIL ================= */
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        padding:18px 5%;
+
+        gap:18px;
+
+    }
+
+    nav{
+
+    padding-top:35px;
+
+}
+
+    nav ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:12px;
+
+    }
+
+    nav a{
+
+        padding:10px 18px;
+
+        font-size:14px;
+
+    }
+
+    .logo{
+
+        font-size:22px;
+
+        text-align:center;
+
+        letter-spacing:2px;
+
+    }
+
+    .hero{
+
+        padding-top:180px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+        line-height:1.2;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+
+    }
+
+    .hero button,
+    .projects-btn,
+    .contact button{
+
+        width:100%;
+
+        max-width:320px;
+
+        font-size:18px;
+
+    }
+
+    .services h2,
+    .projects h2,
+    .contact h2{
+
+        font-size:38px;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .card{
+
+        padding:30px;
+
+    }
+
+    .panel-content,
+    .works-content,
+    .contact-panel-content{
+
+        padding:25px;
+
+    }
+
+    .panel-content h2,
+    .works-content h2,
+    .contact-panel-content h2{
+
+        font-size:34px;
+
+    }
+
+    .slider img{
+
+        width:100%;
+
+        height:240px;
+
+        object-fit:cover;
+
+    }
+
+    .slide-btn{
+
+        width:48px;
+
+        height:48px;
+
+        font-size:24px;
+
+    }
+
+    .floating-btn{
+
+        width:55px;
+
+        height:55px;
+
+        font-size:24px;
+
+    }
+
+}
+
+/* ================= INTRO ================= */
+
+#intro{
+
+    position:fixed;
+
+    opacity:1;
+
+visibility:visible;
+
+background:#050505;
+
+    inset:0;
+
+    transition:1s ease;
+
+    opacity:1;
+
+visibility:visible;
+
+    background:
+    radial-gradient(circle at top left,#7a5230,transparent 25%),
+    radial-gradient(circle at bottom right,#d9a441,transparent 25%),
+    #050505;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:999999;
+
+}
+
+.intro-content{
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.intro-content h1{
+
+    font-size:75px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+    font-family:'Cinzel', serif;
+
+    color:#f0cb69;
+
+    text-shadow:
+    0 0 25px rgba(217,164,65,0.4);
+
+}
+
+.intro-content p{
+
+    font-size:24px;
+
+    color:#d0d0d0;
+
+    margin-bottom:40px;
+
+}
+
+.intro-content button{
+
+    padding:20px 55px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+        145deg,
+        #d9a441,
+        #f0cb69
+    );
+
+    color:black;
+
+    font-size:22px;
+
+    font-weight:900;
+
+    cursor:pointer;
+
+    transition:0.4s;
+
+}
+
+.intro-content button:hover{
+
+    transform:
+    scale(1.08);
+
+    box-shadow:
+    0 0 35px rgba(217,164,65,0.45);
+
+}
+
+/* MOVIL */
+
+@media(max-width:768px){
+
+    .intro-content h1{
+
+        font-size:42px;
+
+    }
+
+    .intro-content p{
+
+        font-size:18px;
+
+    }
+
+}
+
+/* ================= MUDANZAS EXTRA ================= */
+
+.mudanza-box{
+
+    margin-top:60px;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    background:
+    rgba(255,255,255,0.05);
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    text-align:center;
+
+    backdrop-filter:blur(10px);
+
+}
+
+.mudanza-box h3{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.mudanza-box p{
+
+    color:#d0d0d0;
+
+    font-size:20px;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+.mudanza-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.mudanza-btn,
+.maps-btn{
+
+    padding:18px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:800;
+
+    transition:0.4s;
+
+}
+
+.mudanza-btn{
+
+    background:
+    linear-gradient(
+        145deg,
+        #d9a441,
+        #f0cb69
+    );
+
+    color:black;
+
+}
+
+.maps-btn{
+
+    background:#ffffff;
+
+    color:black;
+
+}
+
+.maps-btn i{
+
+    margin-right:10px;
+
+}
+
+.mudanza-btn:hover,
+.maps-btn:hover{
+
+    transform:
+    scale(1.07);
+
+    box-shadow:
+    0 0 30px rgba(217,164,65,0.35);
+
+}
+
+/* ================= SCROLL DOWN ================= */
+
+.scroll-down{
+
+    margin-top:45px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:12px;
+
+    animation:
+    floatDown 2s ease-in-out infinite;
+
+}
+
+.scroll-down span{
+
+    color:#d0d0d0;
+
+    font-size:18px;
+
+    letter-spacing:1px;
+
+}
+
+.scroll-down i{
+
+    font-size:28px;
+
+    color:#d9a441;
+
+}
+
+/* ANIMACION */
+
+@keyframes floatDown{
+
+    0%{
+
+        transform:
+        translateY(0px);
+
+    }
+
+    50%{
+
+        transform:
+        translateY(10px);
+
+    }
+
+    100%{
+
+        transform:
+        translateY(0px);
+
+    }
+
+}
